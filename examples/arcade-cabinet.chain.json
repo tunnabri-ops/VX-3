@@ -1,0 +1,8 @@
+[
+  { "filter": "contrast", "value": 0.4 },
+  { "filter": "saturation", "value": 0.55 },
+  { "filter": "grille", "value": 0.65 },
+  { "filter": "barrel", "value": 0.6 },
+  { "filter": "bloom", "value": 0.45 },
+  { "filter": "vignette", "value": 0.35 }
+]
