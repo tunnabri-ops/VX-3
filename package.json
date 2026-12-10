@@ -1,0 +1,29 @@
+{
+  "name": "vx-3",
+  "version": "1.0.0",
+  "description": "Analogue video/photo filter studio: 23 VHS/CRT/film effects and 10 presets as seeded, reproducible JSON chains. CLI, web studio and MCP server. Zero dependencies.",
+  "main": "src/vx3.js",
+  "bin": {
+    "vx3": "src/cli.js",
+    "vx3-mcp": "src/mcp.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "serve": "node src/cli.js serve"
+  },
+  "keywords": [
+    "vhs",
+    "crt",
+    "retro",
+    "filter",
+    "image-effects",
+    "film-grain",
+    "glitch",
+    "mcp",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

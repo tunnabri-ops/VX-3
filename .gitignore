@@ -1,0 +1,4 @@
+node_modules/
+*.ppm
+*.png
+.DS_Store
